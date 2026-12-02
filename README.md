@@ -1,16 +1,41 @@
-# Capa do Álbum
+# 🎨 Capa do Álbum
 
-![Capa do GitHub](./capa-github.svg)
+> Projeto desenvolvido para a atividade, com uma identidade visual moderna inspirada no universo da programação.
 
-## Projeto
+## 🖼️ Resultado final
 
-Capa de álbum desenvolvida para a atividade, com identidade visual de desenvolvedor e referências a programação.
+![Capa do GitHub](./imagem/capa-github.svg)
 
-### Elementos
-- Miguel Pereira Nogueira
-- Transformando ideias em código e problemas em soluções.
-- Python, JavaScript, TypeScript, React, Node.js e Git
-- Aprender, Criar, Evoluir
-- Crença, valor, talento, medo e sonho
+## 📚 Sobre a atividade
 
-> Arte final sem disco, sem capa de vinil e sem a frase “Sua ideia, com arte.”
+Esta atividade consiste na criação de uma capa com identidade visual de desenvolvedor, reunindo informações, elementos de programação e uma composição visual organizada.
+
+## 🛠️ Processo de criação
+
+A capa foi planejada com uma estética **profissional e moderna**, utilizando fundo escuro e elementos visuais inspirados em tecnologia e programação.
+
+Durante o processo, a arte passou por ajustes para chegar à versão final aprovada, incluindo a remoção do disco, da capa do vinil e de elementos que não deveriam permanecer.
+
+## 📂 Organização
+
+```text
+capa-do-album/
+├── README.md
+├── imagem/
+│   └── capa-github.svg
+├── atividade/
+│   └── resumo.md
+└── processo/
+    └── PROCESSO.md
+```
+
+## 📌 Arquivos
+
+- **imagem/** — contém a capa final.
+- **atividade/** — contém o resumo da atividade.
+- **processo/** — contém o registro do processo de criação.
+- **README.md** — apresenta o projeto e organiza as informações principais.
+
+---
+
+**Projeto desenvolvido para fins de atividade escolar.**
