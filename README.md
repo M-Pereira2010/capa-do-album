@@ -1,7 +1,5 @@
 # 🎨 Capa do Álbum
 
-![Capa do Álbum](./imagem/capa-github.jpg)
-
 ## 📚 Sobre a atividade
 
 Esta atividade consiste na criação de uma capa com identidade visual de desenvolvedor, reunindo informações, elementos de programação e uma composição visual organizada.
